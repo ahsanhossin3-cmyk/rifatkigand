@@ -15,7 +15,7 @@ const TOKENS = [
   process.env.DISCORD_TOKEN_2  // আপনার ২য় আইডির টোকেন
 ];
 
-const VC_ID = '1126797582715326524'; // আপনার ভয়েস চ্যানেলের আইডি
+const VC_ID = process.env.VC_ID || process.env.CHANNEL_ID;
 
 // মানুষের মতো আচরণ তৈরির জন্য র্যান্ডম ডিলের ফাংশন
 const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
